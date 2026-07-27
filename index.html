@@ -51,6 +51,21 @@ nav{display:flex;align-items:center;justify-content:space-between;height:68px}
 @keyframes float1{0%,100%{transform:translate(0,0)}50%{transform:translate(-34px,32px)}}
 @keyframes float2{0%,100%{transform:translate(0,0)}50%{transform:translate(30px,-26px)}}
 .hero .wrap{position:relative;z-index:1}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:48px;align-items:center}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:24px}}
+.hero-art{position:relative;display:flex;justify-content:center;align-items:center}
+.hero-art img{width:100%;max-width:400px;height:auto;animation:bob 5.5s ease-in-out infinite;
+  filter:drop-shadow(0 26px 44px rgba(0,37,18,.16))}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+.hero-art::after{content:'';position:absolute;bottom:6%;left:50%;transform:translateX(-50%);
+  width:46%;height:16px;border-radius:50%;background:rgba(0,37,18,.13);filter:blur(13px);
+  animation:shadowPulse 5.5s ease-in-out infinite}
+@keyframes shadowPulse{0%,100%{transform:translateX(-50%) scale(1);opacity:.5}
+  50%{transform:translateX(-50%) scale(.86);opacity:.32}}
+@media(max-width:900px){.hero-art img{max-width:280px}}
+.lead-art{display:grid;grid-template-columns:1fr 260px;gap:40px;align-items:center;margin-bottom:46px}
+@media(max-width:880px){.lead-art{grid-template-columns:1fr}.lead-art img{display:none}}
+.lead-art img{width:100%;height:auto;animation:bob 6.5s ease-in-out infinite}
 .eyebrow{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);
   color:var(--brand-2);font-size:13px;font-weight:700;padding:7px 15px;border-radius:999px;margin-bottom:26px}
 .dot{width:6px;height:6px;border-radius:50%;background:var(--accent);animation:pulse 2.4s ease-in-out infinite}
@@ -222,6 +237,8 @@ footer{padding:60px 0 80px;font-size:14px;color:var(--muted);border-top:1px soli
 </nav></div></header>
 
 <div class="hero"><div class="wrap">
+  <div class="hero-grid">
+   <div>
   <span class="eyebrow"><i class="dot"></i>주식회사 원일레븐 · 부산 센텀</span>
   <h1>
     <span class="ln"><span>충전 걱정 없는 곳을</span></span>
@@ -232,6 +249,11 @@ footer{padding:60px 0 80px;font-size:14px;color:var(--muted);border-top:1px soli
   <div class="btn-row">
     <a href="#business" class="btn btn-primary">무슨 일을 하냐면</a>
     <a href="#careers" class="btn btn-ghost">채용 보기</a>
+  </div>
+   </div>
+   <div class="hero-art">
+     <img src="/img/station-motion.webp" alt="일레븐 스테이션에서 보조배터리가 나오는 모습" width="500" height="500">
+   </div>
   </div>
 
   <div class="stats rv">
@@ -277,7 +299,11 @@ footer{padding:60px 0 80px;font-size:14px;color:var(--muted);border-top:1px soli
   <div class="rv">
     <div class="label">Product 01</div>
     <h2>일레븐</h2>
-    <p class="lead">배터리가 없어서 곤란한 순간, 그게 저희가 푸는 문제예요.</p>
+    <div class="lead-art">
+      <p class="lead" style="margin:0">배터리가 없어서 곤란한 순간, 그게 저희가 푸는 문제예요.
+         충전기를 못 챙겼거나, 밖에서 갑자기 배터리가 바닥났을 때요.</p>
+      <img src="/img/need-charge.webp" alt="배터리가 부족해 곤란해하는 모습" loading="lazy" width="1000" height="1000">
+    </div>
   </div>
 
   <div class="split">
