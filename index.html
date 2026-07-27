@@ -180,14 +180,6 @@ h2{font-size:clamp(27px,3.7vw,40px);letter-spacing:-.035em;font-weight:800;margi
 .step h4{margin:0 0 7px;font-size:16.5px;color:var(--brand)}
 .step p{margin:0;font-size:14.5px;color:var(--muted)}
 
-/* perf */
-.perf{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(255,255,255,.08);
-  border-radius:var(--radius);overflow:hidden;margin-top:26px}
-@media(max-width:880px){.perf{grid-template-columns:repeat(2,1fr)}}
-.perf div{background:var(--brand);padding:24px;transition:background .3s}
-.perf div:hover{background:var(--brand-2)}
-.perf b{display:block;font-size:25px;font-weight:800;letter-spacing:-.02em;color:#fff;font-variant-numeric:tabular-nums}
-.perf small{color:#8fb3a2;font-size:12.5px}
 
 /* timeline */
 .tl{margin-top:8px}
@@ -407,19 +399,8 @@ footer{padding:60px 0 80px;font-size:14px;color:var(--muted);border-top:1px soli
     </div>
   </div>
 
-  <div class="rv">
-    <h4 style="margin:58px 0 6px;font-size:18px;color:var(--brand)">검증 기록 — 「잦은 자리」 v15</h4>
-    <p style="margin:0;color:var(--muted);font-size:15.5px">전략을 수식으로 적은 뒤,
-       한 번도 학습에 쓰지 않은 구간과 파라미터를 흔든 조건에서 다시 돌려본 결과예요.</p>
-    <div class="perf">
-      <div><b>+6.1%</b><small>표본 밖 20개월</small></div>
-      <div><b>2.15</b><small>샤프 지수</small></div>
-      <div><b>-3.7%</b><small>가장 나빴던 달</small></div>
-      <div><b>20/20</b><small>파라미터 흔들기 통과</small></div>
-    </div>
-    <p class="note">※ 위 수치는 과거 데이터로 돌려본 <b>백테스트 결과</b>예요. 앞으로의 수익을 보장하지 않아요.
-       이 페이지는 저희가 무엇을 만들고 있는지 소개하는 곳이고, 금융투자상품을 권유하는 목적이 아니에요.</p>
-  </div>
+  <p class="note rv">※ 이 페이지는 저희가 무엇을 만들고 있는지 소개하는 곳이에요.
+     금융투자상품을 권유하거나 투자 성과를 안내하는 목적이 아닙니다.</p>
 </div></section>
 
 <section id="history"><div class="wrap">
